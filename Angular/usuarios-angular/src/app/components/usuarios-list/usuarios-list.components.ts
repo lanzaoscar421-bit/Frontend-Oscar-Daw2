@@ -1,5 +1,5 @@
 import { UsuariosCardComponents } from './../usuarios-card/usuarios-card.components';
-import { ChangeDetectionStrategy,Component , inject, } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, signal  } from '@angular/core';
 import { Iusuario } from './../../interfaces/iusuario.interface';
 import { UsuariosServices } from './../../services/usuarios-services';
 
@@ -18,6 +18,7 @@ export class UsuariosListComponents {
   usuariosArray: Iusuario [];
 
   private usuariosServices = inject(UsuariosServices);
+
 
   constructor() {
     this.usuariosArray = [];

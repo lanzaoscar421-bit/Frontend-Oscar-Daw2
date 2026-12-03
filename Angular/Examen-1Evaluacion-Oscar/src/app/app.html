@@ -1,0 +1,32 @@
+<section class="container my-3">
+    <header>
+        <h1 class="bg-primary text-white text-center py-3">
+            Gestion de Productos
+        </h1>
+        <h5 class="text-center py-3">
+            Tendras que interactuar al menos una vez con el Formulario para que se vean los productos 
+        </h5>
+        <hr>
+    </header>
+    <main>
+        <div class="accordion" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        Insertar nuevo producto
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <app-productos-form></app-productos-form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <app-productos-list></app-productos-list>
+    </main>
+    <footer>
+    </footer>
+</section>

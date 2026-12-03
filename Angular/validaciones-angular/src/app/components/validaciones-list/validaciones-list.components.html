@@ -31,9 +31,7 @@
         <div class="my-2">
             <label for="edad" class="form-label mt-lg-3">Edad</label>
             <input type="number" class="form-control" name="edad" id="edad" placeholder="Introduce la edad" formControlName="edad">
-            @if (checkControl('edad','required')) { <div class="text-danger">La edad es obligatoria</div> }
-            @if (checkControl('edad','min')) { <div class="text-danger">Debes ser mayor de edad</div> }
-            @if (checkControl('edad','max')) { <div class="text-danger">Edad máxima: 100</div> }
+  
         </div>
 
         <div class="my-2">
@@ -111,3 +109,59 @@
 
     </form>
 </section>
+
+
+        <div class="my-2">
+            <label for="name" class="form-label mt-lg-3">Nombre</label>
+            <input type="text" class="form-control" name="name" id="name" placeholder="Introduce el nombre"
+                formControlName="name">
+            @if (checkControl('name','required')) { <div class="text-danger">El nombre es obligatorio</div> }
+            @if (checkControl('name','minlength')) { <div class="text-danger">Mínimo 3 caracteres</div> }
+            @if (checkControl('name','maxlength')) { <div class="text-danger">Máximo 20 caracteres</div> }
+        </div>
+
+        <div class="my-2">
+            <label for="description" class="form-label mt-lg-3">Descripcion</label>
+            <input type="text" class="form-control" name="description" id="nombre"
+                placeholder="Introduce la Descripcion" formControlName="description">
+            @if (checkControl('description','required')) { <div class="text-danger">La descripcion es ObLigatoria</div>
+            }
+        </div>
+
+        <div class="my-2">
+            <label for="price" class="form-label mt-lg-3">Precio</label>
+            <input type="number" class="form-control" name="price" id="price" placeholder="Introduce el precio"
+                formControlName="price">
+            @if (checkControl('price','required')) { <div class="text-danger">el Precui es ObLigatorio</div> }
+        </div>
+
+
+
+        <div class="my-2">
+            <label for="categoria" class="form-label mt-lg-3">Categoría</label>
+            <select class="form-select" name="categoria" id="categoria" formControlName="categoria">
+                <option value="">Selecciona...</option>
+                <option value="a">Niño</option>
+                <option value="b">Hombre</option>
+                <option value="c">Mujer</option>
+            </select>
+            @if (checkControl('categoria','required')) { <div class="text-danger">Selecciona una categoría</div> }
+        </div>
+
+
+
+        <div class="my-2">
+            <label for="image" class="form-label mt-lg-3">Web (opcional)</label>
+            <input type="text" class="form-control" name="image" id="image" placeholder="Introduce la url de la Imagen"
+                formControlName="image">
+            @if (checkControl('image','pattern')) { <div class="text-danger">Debe empezar por http:// o https://</div> }
+        </div>
+
+
+        <div class="form-check my-3">
+            <input type="checkbox" class="form-check-input" name="active" id="active" formControlName="active">
+            <label class="form-check-label" for="active">Esta Activo?</label>
+            @if (checkControl('' , '')) { 
+                
+            }
+        </div>

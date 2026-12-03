@@ -25,12 +25,14 @@ export class ProductosFormComponents {
     price: new FormControl(null, [Validators.required, Validators.min(0)]),
     category: new FormControl(null, [Validators.required]),
     image: new FormControl(null, [Validators.required]),
-    active: new FormControl(true, []),
+    active: new FormControl(null, []),
     });
     effect(() => {
 
       const producto =this.productosServices.productoToEdit();
       if(producto){
+
+
         this.productoForm.patchValue(producto);
       }
 

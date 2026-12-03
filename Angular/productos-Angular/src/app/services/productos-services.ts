@@ -1,8 +1,7 @@
 import { Service, signal } from '@angular/core';
 import { Iproductos } from '../interfaces/iproductos.interface';
 
-
-@Service()
+@Service
 export class ProductosServices {
 
     private arrProductos: Iproductos[];

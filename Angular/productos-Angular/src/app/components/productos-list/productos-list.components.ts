@@ -1,5 +1,5 @@
 import { ProductosCardComponents } from './../productos-card/productos-card.components';
-import { ChangeDetectionStrategy,Component , inject,  } from '@angular/core';
+import { ChangeDetectionStrategy,Component , inject  } from '@angular/core';
 import { ProductosServices } from '../../services/productos-services';
 import { Iproductos } from '../../interfaces/iproductos.interface';
 
