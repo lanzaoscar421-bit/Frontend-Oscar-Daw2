@@ -1,13 +1,28 @@
-<div class="row">
+<section>
+  <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2 mb-4 pb-2 border-bottom">
+    <div>
+      <h1 class="h4 fw-bold text-dark mb-0">Listado de Usuarios</h1>
+      <small class="text-secondary">
+        Total registrados: <strong>{{ usuariosArray.length }}</strong>
+      </small>
+    </div>
+
+    <a [routerLink]="['/nuevousuario']"class="btn btn-secondary btn-sm px-3 py-2 ms-lg-2">
+      + Nuevo usuario
+    </a>
+  </div>
+
+  <div class="row g-4">
     @for (usuario of usuariosArray; track usuario.id) {
-
-    <article class="col-12 col-md-6 col-sm-3">
-
-
-        <app-users-card [miUsuario]="usuario"> </app-users-card>
-
-
-    </article>
+      <article class="col-12 col-md-6 col-xl-4">
+        <app-users-card [miUsuario]="usuario"></app-users-card>
+      </article>
+    } @empty {
+      <div class="col-12">
+        <div class="alert alert-light border text-center py-4 text-secondary">
+          No hay usuarios disponibles en este momento.
+        </div>
+      </div>
     }
-
-</div>
+  </div>
+</section>

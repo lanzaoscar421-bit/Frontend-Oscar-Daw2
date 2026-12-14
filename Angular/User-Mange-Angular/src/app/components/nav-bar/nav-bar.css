@@ -1,0 +1,10 @@
+.nav-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+}
+
+.navbar-brand {
+  font-size: 1.15rem;
+}

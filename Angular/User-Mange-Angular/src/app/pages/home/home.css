@@ -1,0 +1,11 @@
+
+.home-full {
+  min-height: calc(100vh - 72px);
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8f9fa 0%, #eef2f6 100%);
+  border-bottom: 1px solid #dee2e6;
+}
+.letter-spacing {
+  letter-spacing: 0.08em;
+}
